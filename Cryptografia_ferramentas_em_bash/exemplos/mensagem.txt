@@ -1,0 +1,2 @@
+Ola Mundo! Este arquivo serve para teste
+Teste com acentos: ação, coração, você.
