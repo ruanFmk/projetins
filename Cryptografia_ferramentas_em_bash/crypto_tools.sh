@@ -144,7 +144,7 @@ base64_codificar() {
 base64_decodificar() {
     if ! base64 -d; then
         erro "codigo invalido"
-        retun 1
+        return 1
     fi
 }
 
