@@ -6,8 +6,8 @@ with open("wordlist.txt", "r") as file:
     for word in wordlist:
         data = {"user": "", "password": ""}
         response = requests.post("", data=data)
-        # coloque o endereco dentro das aspas
-        if "logout" in response.text:
+        # coloque o endereco do host dentro das aspas
+        if "logout" or "Lougout" in response.text:
             print("senha {} correta".format(word))
 
-print(response.text)
+# print(response.text)
