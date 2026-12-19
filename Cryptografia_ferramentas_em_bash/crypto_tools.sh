@@ -150,10 +150,11 @@ base64_decodificar() {
 
 # Gera o hash dos dados. O algoritmo chega em $1: "md5" ou "sha256".
 gerar_hash() {
-    # TODO: usar md5sum ou sha256sum conforme $1 (um case resolve).
-    # Dica: a saída vem como "hash  -". Mostre só o hash
-    #       (cut -d' ' -f1 ou awk '{print $1}').
-    nao_implementado "Hash ($1)"
+    case "$1" in
+    md5) md5sum;;
+    sha256) sha256sum | cut -d" " -f1;;
+    *) erro "Informacao invalida: $1"; return 1;;
+    esac
 }
 
 # ============================================================
